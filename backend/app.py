@@ -15,7 +15,8 @@ allowed_origins = [
     "http://localhost:5174", 
     "http://localhost:5175",
     "http://127.0.0.1:5173",
-    # Production Vercel frontend URL
+    # Production Vercel frontend URLs
+    "https://threatlens-beta.vercel.app",
     "https://threatlens-g3sgal404-divyanjalis-projects.vercel.app",
 ]
 
